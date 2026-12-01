@@ -1,0 +1,61 @@
+review_id,review_text,sentiment,rating
+POS001,Excellent product and very good quality. Works exactly as expected.,positive,5
+POS002,I love this purchase. It is easy to use and worth the money.,positive,5
+POS003,Great value for the price. The delivery was quick too.,positive,4
+POS004,The product feels durable and performs really well.,positive,5
+POS005,"Amazing quality, simple setup, and reliable performance.",positive,5
+POS006,Very happy with this item. I would definitely recommend it.,positive,4
+POS007,The design is attractive and the product works perfectly.,positive,5
+POS008,Fantastic purchase. It exceeded my expectations.,positive,5
+POS009,Good build quality and useful features. Five stars.,positive,4
+POS010,This is exactly what I needed. Very satisfied.,positive,5
+POS011,The item arrived safely and works like a charm.,positive,5
+POS012,Excellent performance so far. No issues at all.,positive,4
+POS013,"Easy to install, easy to operate, and good quality.",positive,5
+POS014,A great product that is worth every penny.,positive,5
+POS015,I am impressed with the quality and functionality.,positive,4
+POS016,Works better than my previous product. Highly recommended.,positive,5
+POS017,The packaging was neat and the product is excellent.,positive,5
+POS018,Very useful product with a thoughtful design.,positive,4
+POS019,Superb quality and a smooth user experience.,positive,5
+POS020,"Reliable, affordable, and exactly as described.",positive,5
+POS021,I bought this as a gift and it was loved.,positive,4
+POS022,The product is comfortable to use and well made.,positive,5
+POS023,Fast delivery and excellent customer experience.,positive,5
+POS024,It performs consistently and feels premium.,positive,4
+POS025,A very satisfying purchase. I would buy it again.,positive,5
+POS026,Clear instructions and a straightforward setup.,positive,5
+POS027,The features are useful and everything works well.,positive,4
+POS028,Great product for everyday use.,positive,5
+POS029,The quality is better than I expected at this price.,positive,5
+POS030,No problems after weeks of use. Very pleased.,positive,4
+NEG001,Very poor quality. It stopped working after two days.,negative,1
+NEG002,I regret buying this product. It is not worth the price.,negative,1
+NEG003,The item arrived damaged and the packaging was terrible.,negative,2
+NEG004,Disappointing performance and difficult to use.,negative,1
+NEG005,The product feels cheap and poorly made.,negative,1
+NEG006,It does not work as advertised. Very unhappy.,negative,2
+NEG007,Terrible experience. I would not recommend this item.,negative,1
+NEG008,The battery drains quickly and does not last.,negative,1
+NEG009,The product stopped working and customer support was unhelpful.,negative,2
+NEG010,Poor value for money. There are better options available.,negative,1
+NEG011,The instructions are confusing and setup was frustrating.,negative,1
+NEG012,It arrived late and had several visible defects.,negative,2
+NEG013,The material feels flimsy and breaks easily.,negative,1
+NEG014,I expected much better quality for this price.,negative,1
+NEG015,The item is uncomfortable and difficult to operate.,negative,2
+NEG016,Not satisfied. The product does not meet my needs.,negative,1
+NEG017,The sound quality is bad and there is constant noise.,negative,1
+NEG018,It overheats during normal use. Very disappointing.,negative,2
+NEG019,The product was missing important parts.,negative,1
+NEG020,A waste of money. It failed shortly after purchase.,negative,1
+NEG021,The design looks nice but the functionality is poor.,negative,2
+NEG022,It keeps disconnecting and is unreliable.,negative,1
+NEG023,The size was incorrect and the description was misleading.,negative,1
+NEG024,The item has scratches and looks used.,negative,2
+NEG025,Extremely disappointed with this purchase.,negative,1
+NEG026,The quality control is awful. Mine arrived broken.,negative,1
+NEG027,"It is slow, unreliable, and frustrating to use.",negative,2
+NEG028,The product does not match the pictures online.,negative,1
+NEG029,I had to return it because it never worked properly.,negative,1
+NEG030,Cheap construction and poor overall performance.,negative,2
