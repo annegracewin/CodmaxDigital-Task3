@@ -1,0 +1,14 @@
+AMAZON PRODUCT REVIEW SENTIMENT ANALYSIS - QUICK START
+
+1. Install Python 3.9+.
+2. Open this folder in VS Code.
+3. Open Terminal > New Terminal.
+4. Run:
+   python -m pip install -r requirements.txt
+5. Train the model:
+   python main.py train
+6. Try a prediction:
+   python main.py predict --review "Excellent product, works perfectly."
+
+The included CSV is a small demonstration dataset. See README.md for details
+on using a larger labelled dataset and understanding the evaluation results.
